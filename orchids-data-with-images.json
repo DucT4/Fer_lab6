@@ -1,0 +1,222 @@
+[
+  {
+    "name": "name 1",
+    "origin": "origin 1",
+    "category": "category 1",
+    "price": 79,
+  "image": "assets/download (1).jpg",
+    "description": "description 1",
+    "isSpecial": false,
+    "id": "1"
+  },
+  {
+    "name": "name 2",
+    "origin": "origin 2",
+    "category": "category 2",
+    "price": 85,
+  "image": "assets/download (2).jpg",
+    "description": "description 2",
+    "isSpecial": false,
+    "id": "2"
+  },
+  {
+    "name": "name 3",
+    "origin": "origin 3",
+    "category": "category 3",
+    "price": 97,
+  "image": "assets/download (3).jpg",
+    "description": "description 3",
+    "isSpecial": false,
+    "id": "3"
+  },
+  {
+    "name": "name 4",
+    "origin": "origin 4",
+    "category": "category 4",
+    "price": 79,
+  "image": "assets/download (4).jpg",
+    "description": "description 4",
+    "isSpecial": false,
+    "id": "4"
+  },
+  {
+    "name": "name 5",
+    "origin": "origin 5",
+    "category": "category 5",
+    "price": 84,
+  "image": "assets/download (5).jpg",
+    "description": "description 5",
+    "isSpecial": false,
+    "id": "5"
+  },
+  {
+    "name": "name 6",
+    "origin": "origin 6",
+    "category": "category 6",
+    "price": 59,
+  "image": "assets/download (6).jpg",
+    "description": "description 6",
+    "isSpecial": false,
+    "id": "6"
+  },
+  {
+    "name": "name 7",
+    "origin": "origin 7",
+    "category": "category 7",
+    "price": 15,
+  "image": "assets/download (7).jpg",
+    "description": "description 7",
+    "isSpecial": false,
+    "id": "7"
+  },
+  {
+    "name": "name 8",
+    "origin": "origin 8",
+    "category": "category 8",
+    "price": 30,
+  "image": "assets/download (8).jpg",
+    "description": "description 8",
+    "isSpecial": false,
+    "id": "8"
+  },
+  {
+    "name": "name 9",
+    "origin": "origin 9",
+    "category": "category 9",
+    "price": 10,
+  "image": "assets/download (9).jpg",
+    "description": "description 9",
+    "isSpecial": false,
+    "id": "9"
+  },
+  {
+    "name": "name 10",
+    "origin": "origin 10",
+    "category": "category 10",
+    "price": 56,
+  "image": "assets/download (10).jpg",
+    "description": "description 10",
+    "isSpecial": false,
+    "id": "10"
+  },
+  {
+    "name": "name 11",
+    "origin": "origin 11",
+    "category": "category 11",
+    "price": 87,
+  "image": "assets/download (11).jpg",
+    "description": "description 11",
+    "isSpecial": false,
+    "id": "11"
+  },
+  {
+    "name": "name 12",
+    "origin": "origin 12",
+    "category": "category 12",
+    "price": 82,
+  "image": "assets/download (12).jpg",
+    "description": "description 12",
+    "isSpecial": false,
+    "id": "12"
+  },
+  {
+    "name": "name 13",
+    "origin": "origin 13",
+    "category": "category 13",
+    "price": 33,
+  "image": "assets/download (13).jpg",
+    "description": "description 13",
+    "isSpecial": false,
+    "id": "13"
+  },
+  {
+    "name": "name 14",
+    "origin": "origin 14",
+    "category": "category 14",
+    "price": 58,
+  "image": "assets/download (14).jpg",
+    "description": "description 14",
+    "isSpecial": false,
+    "id": "14"
+  },
+  {
+    "name": "name 15",
+    "origin": "origin 15",
+    "category": "category 15",
+    "price": 67,
+  "image": "assets/download (15).jpg",
+    "description": "description 15",
+    "isSpecial": false,
+    "id": "15"
+  },
+  {
+    "name": "name 16",
+    "origin": "origin 16",
+    "category": "category 16",
+    "price": 19,
+  "image": "assets/download (16).jpg",
+    "description": "description 16",
+    "isSpecial": false,
+    "id": "16"
+  },
+  {
+    "name": "name 17",
+    "origin": "origin 17",
+    "category": "category 17",
+    "price": 98,
+  "image": "assets/download (17).jpg",
+    "description": "description 17",
+    "isSpecial": false,
+    "id": "17"
+  },
+  {
+    "name": "name 18",
+    "origin": "origin 18",
+    "category": "category 18",
+    "price": 27,
+  "image": "assets/download (18).jpg",
+    "description": "description 18",
+    "isSpecial": false,
+    "id": "18"
+  },
+  {
+    "name": "name 19",
+    "origin": "origin 19",
+    "category": "category 19",
+    "price": 37,
+  "image": "assets/download (19).jpg",
+    "description": "description 19",
+    "isSpecial": false,
+    "id": "19"
+  },
+  {
+    "name": "name 20",
+    "origin": "origin 20",
+    "category": "category 20",
+    "price": 29,
+  "image": "assets/download (20).jpg",
+    "description": "description 20",
+    "isSpecial": false,
+    "id": "20"
+  },
+  {
+    "name": "name 21",
+    "origin": "origin 21",
+    "category": "category 21",
+    "price": 45,
+  "image": "assets/download (21).jpg",
+    "description": "description 21",
+    "isSpecial": false,
+    "id": "21"
+  },
+  {
+    "name": "name 22",
+    "origin": "origin 22",
+    "category": "category 22",
+    "price": 54,
+  "image": "assets/download (22).jpg",
+    "description": "description 22",
+    "isSpecial": false,
+    "id": "22"
+  }
+]
